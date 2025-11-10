@@ -1,7 +1,7 @@
 # 🎨 Galería de Componentes Flutter
 
-**Nombre:** [Tu nombre completo]  
-**Matrícula:** [Tu matrícula]  
+**Nombre:** Jaime Castañeda Rodriguez
+**Matrícula:** i20223tn088
 **Materia:** Desarrollo Móvil Integral  
 **Práctica 1:** Galería de Componentes Flutter
 
@@ -169,10 +169,6 @@ flutter test
 
 - **v1.0.0** - Implementación inicial de los 8 componentes base
 
-## 👨‍💻 Desarrollado por
 
-**Jaime Castañeda Rodriguez**  
-**Matrícula:** I20223tn088   
-**Fecha:** Noviembre 2025
 
 ---
