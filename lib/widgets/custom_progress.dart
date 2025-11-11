@@ -7,6 +7,7 @@ class CustomProgress extends StatelessWidget {
   final ProgressVariant variant;
   final Color? color;
   final Color? backgroundColor;
+  final bool isAnimated;
 
   const CustomProgress({
     super.key,
@@ -14,6 +15,7 @@ class CustomProgress extends StatelessWidget {
     this.variant = ProgressVariant.linear,
     this.color,
     this.backgroundColor,
+    this.isAnimated = false,
   });
 
   @override

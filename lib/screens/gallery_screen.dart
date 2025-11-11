@@ -36,22 +36,25 @@ class GalleryScreen extends StatelessWidget {
               description: 'CustomButton con diferentes variantes',
               children: [
                 const SizedBox(height: 12),
-                const CustomButton(
+                CustomButton(
                   text: 'Primary Button',
                   variant: ButtonVariant.primary,
                   width: double.infinity,
+                  onPressed: () {}, // Botón habilitado
                 ),
                 const SizedBox(height: 12),
-                const CustomButton(
+                CustomButton(
                   text: 'Secondary Button',
                   variant: ButtonVariant.secondary,
                   width: double.infinity,
+                  onPressed: () {}, // Botón habilitado
                 ),
                 const SizedBox(height: 12),
-                const CustomButton(
+                CustomButton(
                   text: 'Outlined Button',
                   variant: ButtonVariant.outlined,
                   width: double.infinity,
+                  onPressed: () {}, // Botón habilitado
                 ),
               ],
             ),

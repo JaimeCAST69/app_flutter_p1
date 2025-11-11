@@ -13,9 +13,10 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'Galería de Componentes Flutter',
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF2196F3)),
-        useMaterial3: true,
+        useMaterial3:
+            false, // Deshabilitamos Material3 para usar colores personalizados
         fontFamily: 'Roboto',
+        // Removemos el ColorScheme.fromSeed para evitar sobreescritura
       ),
       home: const GalleryScreen(),
       debugShowCheckedModeBanner: false,

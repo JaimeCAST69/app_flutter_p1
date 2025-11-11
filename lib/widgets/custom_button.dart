@@ -38,7 +38,7 @@ class CustomButton extends StatelessWidget {
     return ElevatedButton(
       onPressed: onPressed,
       style: ElevatedButton.styleFrom(
-        backgroundColor: const Color(0xFF2196F3),
+        backgroundColor: const Color(0xFF2196F3), // Azul Material Design
         foregroundColor: Colors.white,
         elevation: 4,
         shadowColor: const Color(0xFF2196F3).withOpacity(0.3),
@@ -55,15 +55,15 @@ class CustomButton extends StatelessWidget {
     return ElevatedButton(
       onPressed: onPressed,
       style: ElevatedButton.styleFrom(
-        backgroundColor: const Color(0xFFF5F5F5),
-        foregroundColor: const Color(0xFF424242),
-        elevation: 1,
-        shadowColor: Colors.black12,
+        backgroundColor: const Color(0xFF4CAF50), // Verde Material Design
+        foregroundColor: Colors.white,
+        elevation: 2,
+        shadowColor: const Color(0xFF4CAF50).withOpacity(0.3),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
       ),
       child: Text(
         text,
-        style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w500),
+        style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
       ),
     );
   }
